@@ -1,0 +1,31 @@
+{
+  "source_run": "medical-sft-10k-run1",
+  "base_model": "Qwen/Qwen3.5-2B",
+  "dataset": "FreedomIntelligence/HuatuoGPT-sft-data-v1",
+  "confirmed_from_saved_artifacts": {
+    "train_examples": 10000,
+    "val_examples": 200,
+    "test_examples": 200,
+    "data_split_seed": 3407,
+    "epochs_in_val_log": 1,
+    "final_step": 2500,
+    "best_step": 2250,
+    "eval_interval_in_val_log": 250,
+    "lora_r": 8,
+    "lora_alpha": 16,
+    "lora_dropout": 0.0,
+    "target_module_count": 12
+  },
+  "reconstructed_from_source_defaults_not_recorded_in_historical_run": {
+    "max_length": 384,
+    "learning_rate": 0.0001,
+    "gradient_accumulation": 4,
+    "training_seed": 3407
+  },
+  "limitations": [
+    "The original launch command and full run configuration were not saved.",
+    "Current installed dependencies are recorded, not proven to be the versions used during historical training.",
+    "Original base model repository revision was not recorded.",
+    "Adapter files contain no optimizer or scheduler state."
+  ]
+}

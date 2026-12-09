@@ -1,0 +1,23 @@
+{
+  "source": "data/raw/HuatuoGPT_sft_data_v1.jsonl",
+  "seed": 3407,
+  "eligible_unique_rows": 138782,
+  "splits": {
+    "train": 10000,
+    "val": 200,
+    "test": 200
+  },
+  "filter_stats": {
+    "total_lines": 226042,
+    "length": 86577,
+    "short_normalized_question": 8,
+    "possible_pii_or_url": 15,
+    "duplicate_question": 660
+  },
+  "limitations": [
+    "Only the first question-answer pair of each dialogue is retained.",
+    "PII screening is heuristic and incomplete; medical facts are NOT validated.",
+    "Near-duplicates and semantically related examples may cross splits.",
+    "The train script may skip samples exceeding its actual token limit."
+  ]
+}

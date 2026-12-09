@@ -1,0 +1,8 @@
+{
+  "data/raw/HuatuoGPT_sft_data_v1.jsonl": "bfbaca0810171e8afb4b0c62163ccd0804aacb30a575c2590e6e0fd0679123c9",
+  "data/cleaned_10k/train.jsonl": "3384ca8c1442ed49a316b607ba1cf8b87e549386765ed9872837b5626f62056c",
+  "data/cleaned_10k/val.jsonl": "031a204c533e7dee037dcbfff2f22638aaacc10484b17252b58c94f670e34683",
+  "data/cleaned_10k/test.jsonl": "990ba5312499f4106f781682ef6d2ebe33935e4193801892f1d1183932288e41",
+  "outputs/medical-sft-10k-run1/adapter-final/adapter_model.safetensors": "939167eb2fe738b95fb16da98e9fbc5a4c044dc0fb24a7ef3b14c383d81a9c91",
+  "outputs/medical-sft-10k-run1/adapter-best/adapter_model.safetensors": "e0ad27d5f9c1dbd40b1dcb974cb5680152fc7c9d07bb6301f2238c5d424c9bd0"
+}

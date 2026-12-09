@@ -1,0 +1,14 @@
+{
+  "initial_val_loss": 2.5955957372059832,
+  "best_val_loss": 1.972853549272765,
+  "best_step": 2250,
+  "final_step": 2500,
+  "train_examples": 10000,
+  "val_examples": 200,
+  "skipped_train": 0,
+  "skipped_val": 0,
+  "model_path": "Qwen/Qwen3.5-2B",
+  "base_weights_overwritten": false,
+  "notes": "Loss is not a clinical safety or correctness metric. Adapter snapshots are not full optimizer-state resumable checkpoints.",
+  "final_val_loss": 1.9732836266107197
+}
